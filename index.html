@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet | 3D Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+    <div class="loader-circle"></div>
+    <h2>MEET<span>.</span></h2>
+    <p>WELCOME TO MY WORLD</p>
+</div>
+
+
+    <nav class="navbar">
+        <h2 class="logo">MEET<span>.</span></h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO MY CREATIVE WORLD</p>
+
+            <h1>CREATE YOUR<br>
+                OWN <span>UNIVERSE.</span>
+            </h1>
+
+            <p class="hero-text">
+                Hello! I am Meet. Welcome to my 3D creative portfolio.
+            </p>
+
+            <a href="#projects" class="main-btn">Explore My Work ↗</a>
+        </div>
+
+        <div id="three-container"></div>
+    </section>
+
+    <section class="about glass" id="about">
+        <p class="tagline">DISCOVER MY WORLD</p>
+        <h2>About Me</h2>
+
+        <p>
+            Hello! My name is Meet Patel.
+            I am learning web development, Python
+            and creative digital design.
+        </p>
+    </section>
+
+    <section class="projects" id="projects">
+        <p class="tagline">MY CREATIVE WORK</p>
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card glass">
+                <h3>01. 3D Website</h3>
+                <p>A creative website with 3D animation.</p>
+            </div>
+
+            <div class="project-card glass">
+                <h3>02. Creative Design</h3>
+                <p>Modern and creative digital designs.</p>
+            </div>
+
+            <div class="project-card glass">
+                <h3>03. My Portfolio</h3>
+                <p>My personal portfolio website.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact glass" id="contact">
+        <p class="tagline">GET IN TOUCH</p>
+        <h2>Let's Connect</h2>
+
+        <p class="contact-intro">
+            Have a project in mind? Let's talk!
+        </p>
+
+        <form id="contactForm">
+            <input
+                type="text"
+                id="userName"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="userEmail"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="userMessage"
+                placeholder="Your Message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message ↗</button>
+
+            <p id="formStatus"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Meet Patel | All Rights Reserved.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
